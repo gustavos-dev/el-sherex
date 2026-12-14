@@ -4,14 +4,14 @@ Complementa [docs/frontend-direction.md](docs/frontend-direction.md) com as deci
 
 ## Cena
 
-Primeira pessoa, sentado à mesa. Seis camadas, todas em `public/index.html` dentro de `.world` (16:9, recorte tipo *cover*):
+Primeira pessoa, sentado à mesa. Camadas dentro de `.world` em `public/index.html` (16:9, recorte tipo *cover* ancorado no topo: em janelas largas só a borda da mesa sai de quadro):
 
 1. `assets/environment/room.svg`: parede em painéis, estante com fichários e um pato de borracha, quadro branco com marcas de dias contados, arquivo com monitor CRT ligado, cadeira vazia.
 2. Adversário: PNG original em `assets/characters/`, atrás da mesa, sombra projetada na parede.
-3. `assets/environment/lamp.svg`: luminária pendente sobre a mesa. Única luz quente da sala.
-4. `assets/environment/desk.svg`: mesa de madeira gasta em perspectiva (ponto de fuga na altura dos olhos do adversário).
-5. Arma (`assets/weapons/trinta-e-doze.svg`) e o cartucho (CSS).
-6. Luz, vinheta e grão (`assets/ui/grain.png`), depois o HUD.
+3. `assets/environment/desk.svg`: mesa de madeira gasta em perspectiva (ponto de fuga na altura dos olhos do adversário).
+4. Cartucho (CSS), arma (`assets/weapons/trinta-e-doze.svg`) e os cartuchos restantes em pé na borda da mesa.
+5. `assets/environment/lamp.svg`: luminária pendente e o cone de luz. Única luz quente da sala.
+6. Vinheta e grão (`assets/ui/grain.png`), depois o HUD.
 
 A sala é escura por iluminação, não por ausência: o cone da luminária revela mesa e adversário; o CRT dá um contraponto frio à direita.
 
