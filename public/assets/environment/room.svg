@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="wall" cx="960" cy="400" r="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1c2e26"/>
+      <stop offset=".3" stop-color="#111e19"/>
+      <stop offset=".58" stop-color="#09100d"/>
+      <stop offset="1" stop-color="#040706"/>
+    </radialGradient>
+    <radialGradient id="warm" cx="960" cy="300" r="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2c27b" stop-opacity=".16"/>
+      <stop offset=".55" stop-color="#f2c27b" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#f2c27b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crt" cx="1552" cy="452" r="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#91c9b0" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#91c9b0" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#91c9b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="board" x1="0" x2="1">
+      <stop offset="0" stop-color="#46514b"/>
+      <stop offset="1" stop-color="#232b27"/>
+    </linearGradient>
+    <linearGradient id="lower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1411"/>
+      <stop offset="1" stop-color="#040706"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4a3b"/>
+      <stop offset="1" stop-color="#0d281f"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".28"/>
+    </pattern>
+    <linearGradient id="edges" x1="0" x2="1">
+      <stop offset="0" stop-color="#010201" stop-opacity=".62"/>
+      <stop offset=".3" stop-color="#010201" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#010201" stop-opacity="0"/>
+      <stop offset="1" stop-color="#010201" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="shelfShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".7"/>
+      <stop offset=".35" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- parede -->
+  <rect width="1920" height="1080" fill="url(#wall)"/>
+  <g fill="#040807" opacity=".85">
+    <rect x="190" y="74" width="4" height="540"/><rect x="574" y="74" width="4" height="540"/>
+    <rect x="766" y="74" width="4" height="540"/><rect x="1150" y="74" width="4" height="540"/>
+    <rect x="1342" y="74" width="4" height="540"/><rect x="1726" y="74" width="4" height="540"/>
+    <rect x="958" y="74" width="4" height="540"/><rect x="382" y="74" width="4" height="540"/>
+    <rect x="1534" y="74" width="4" height="540"/>
+  </g>
+  <g fill="#2c4439" opacity=".35">
+    <rect x="194" y="74" width="2" height="540"/><rect x="578" y="74" width="2" height="540"/>
+    <rect x="770" y="74" width="2" height="540"/><rect x="1154" y="74" width="2" height="540"/>
+    <rect x="1346" y="74" width="2" height="540"/><rect x="1730" y="74" width="2" height="540"/>
+    <rect x="962" y="74" width="2" height="540"/><rect x="386" y="74" width="2" height="540"/>
+    <rect x="1538" y="74" width="2" height="540"/>
+  </g>
+  <rect width="1920" height="66" fill="#030605"/>
+  <rect y="66" width="1920" height="10" fill="#0e1815"/>
+  <rect y="66" width="1920" height="2" fill="#2a3f35" opacity=".6"/>
+  <rect y="612" width="1920" height="468" fill="url(#lower)"/>
+  <rect y="604" width="1920" height="16" fill="#0c1512"/>
+  <rect y="604" width="1920" height="2" fill="#2f473c" opacity=".7"/>
+  <rect y="618" width="1920" height="3" fill="#000" opacity=".6"/>
+  <rect width="1920" height="1080" fill="url(#warm)"/>
+
+  <!-- estante -->
+  <polygon points="200,166 586,166 586,838 236,850" fill="#000" opacity=".35"/>
+  <rect x="186" y="156" width="364" height="660" fill="#080e0c"/>
+  <rect x="170" y="140" width="22" height="690" fill="#21180f"/><rect x="186" y="140" width="5" height="690" fill="#35271a"/>
+  <rect x="544" y="140" width="22" height="690" fill="#1a130c"/><rect x="544" y="140" width="4" height="690" fill="#0c0805"/>
+  <rect x="170" y="134" width="396" height="22" fill="#2a1e13"/><rect x="170" y="134" width="396" height="3" fill="#4a3624"/>
+  <g fill="#271c12">
+    <rect x="192" y="308" width="352" height="16"/><rect x="192" y="470" width="352" height="16"/>
+    <rect x="192" y="632" width="352" height="16"/><rect x="192" y="794" width="352" height="16"/>
+  </g>
+  <g fill="#47331f">
+    <rect x="192" y="308" width="352" height="3"/><rect x="192" y="470" width="352" height="3"/>
+    <rect x="192" y="632" width="352" height="3"/><rect x="192" y="794" width="352" height="3"/>
+  </g>
+
+  <!-- fichários -->
+  <g>
+    <rect x="202" y="186" width="40" height="122" fill="#1e3a30"/><rect x="210" y="204" width="24" height="34" fill="#7d8b7f" opacity=".45"/><circle cx="222" cy="288" r="5" fill="#07100c"/>
+    <rect x="244" y="194" width="36" height="114" fill="#244639"/><rect x="251" y="212" width="22" height="30" fill="#7d8b7f" opacity=".4"/><circle cx="262" cy="288" r="5" fill="#07100c"/>
+    <rect x="282" y="182" width="42" height="126" fill="#4d2620"/><rect x="290" y="200" width="26" height="34" fill="#a99a86" opacity=".35"/><circle cx="303" cy="288" r="5" fill="#120807"/>
+    <rect x="326" y="198" width="34" height="110" fill="#1a2e27"/><rect x="332" y="214" width="22" height="28" fill="#7d8b7f" opacity=".35"/>
+    <g transform="rotate(-13 384 308)"><rect x="366" y="196" width="36" height="112" fill="#2b2f28"/><rect x="373" y="212" width="22" height="30" fill="#8a8b7c" opacity=".3"/></g>
+    <rect x="202" y="186" width="5" height="122" fill="#000" opacity=".3"/>
+  </g>
+  <!-- pato de borracha -->
+  <g>
+    <ellipse cx="482" cy="306" rx="40" ry="5" fill="#000" opacity=".45"/>
+    <path d="M444 296 Q446 270 478 268 Q510 266 520 284 Q522 300 500 304 L456 304 Q444 304 444 296Z" fill="#9d8331"/>
+    <path d="M450 300 Q470 306 512 298 Q520 294 520 288 Q506 302 452 296Z" fill="#6c5a21"/>
+    <circle cx="500" cy="254" r="19" fill="#a98d36"/>
+    <path d="M486 262 Q500 276 516 260 Q512 272 500 273 Q490 272 486 262Z" fill="#7a6626"/>
+    <polygon points="516,252 540,258 516,264" fill="#a95a28"/>
+    <circle cx="506" cy="248" r="3" fill="#0a0a08"/>
+    <path d="M462 280 Q474 272 490 282" stroke="#6c5a21" stroke-width="3" fill="none"/>
+  </g>
+  <!-- caixa LEGACY e livros -->
+  <g>
+    <rect x="206" y="440" width="150" height="30" fill="#2c3a33"/><rect x="214" y="412" width="136" height="28" fill="#3b2b22"/><rect x="202" y="390" width="144" height="22" fill="#1f2c27"/>
+    <rect x="206" y="440" width="150" height="3" fill="#43574c" opacity=".6"/><rect x="214" y="412" width="136" height="3" fill="#5a4334" opacity=".6"/>
+    <polygon points="370,362 528,362 528,470 370,470" fill="#4a3826"/>
+    <polygon points="370,362 528,362 518,352 380,352" fill="#5f4830"/>
+    <rect x="370" y="362" width="158" height="3" fill="#6d5437"/>
+    <text x="449" y="428" font-family="'Courier New',monospace" font-weight="700" font-size="24" letter-spacing="3" text-anchor="middle" fill="#21170d">LEGACY</text>
+    <rect x="388" y="440" width="64" height="16" fill="#cfc9b3" opacity=".28" transform="rotate(-3 420 448)"/>
+  </g>
+  <!-- prateleira 3 -->
+  <g>
+    <g transform="rotate(9 214 632)"><rect x="206" y="520" width="34" height="112" fill="#203b31"/></g>
+    <rect x="244" y="512" width="38" height="120" fill="#1b2d26"/>
+    <rect x="286" y="522" width="34" height="110" fill="#283028"/>
+    <rect x="324" y="508" width="40" height="124" fill="#23443a"/><rect x="332" y="526" width="24" height="30" fill="#7d8b7f" opacity=".35"/>
+    <rect x="420" y="574" width="44" height="58" fill="#161d1a"/><rect x="420" y="574" width="44" height="6" fill="#2a3530"/>
+    <g stroke-width="4" stroke-linecap="round"><line x1="430" y1="574" x2="424" y2="540" stroke="#7a3329"/><line x1="442" y1="574" x2="446" y2="534" stroke="#4d6d60"/><line x1="452" y1="574" x2="462" y2="546" stroke="#8e8b74"/></g>
+    <g transform="rotate(-8 506 632)"><rect x="480" y="570" width="56" height="58" fill="#202a26"/><rect x="490" y="576" width="36" height="16" fill="#6e7b73" opacity=".4"/><rect x="520" y="604" width="10" height="16" fill="#0b100e"/></g>
+  </g>
+  <!-- prateleira 4 -->
+  <g>
+    <path d="M220 792 C220 760 300 744 330 770 C356 792 270 800 250 784" stroke="#0f1714" stroke-width="7" fill="none"/>
+    <rect x="360" y="700" width="160" height="94" fill="#141b18"/>
+    <rect x="368" y="708" width="144" height="12" fill="#232d29"/><rect x="368" y="726" width="144" height="12" fill="#1d2622"/><rect x="368" y="744" width="144" height="12" fill="#232d29"/>
+  </g>
+  <rect x="192" y="156" width="352" height="150" fill="url(#shelfShade)"/>
+  <rect x="192" y="324" width="352" height="146" fill="url(#shelfShade)"/>
+  <rect x="192" y="486" width="352" height="146" fill="url(#shelfShade)"/>
+  <rect x="192" y="648" width="352" height="146" fill="url(#shelfShade)"/>
+
+  <!-- quadro branco -->
+  <rect x="1296" y="146" width="370" height="226" fill="#000" opacity=".35" transform="translate(10 14)"/>
+  <rect x="1290" y="136" width="370" height="226" fill="#373e3a"/>
+  <rect x="1298" y="144" width="354" height="210" fill="url(#board)"/>
+  <rect x="1290" y="136" width="370" height="3" fill="#7f8a84" opacity=".6"/>
+  <g stroke="#14231d" stroke-width="3" stroke-linecap="round" opacity=".85">
+    <path d="M1320 170v40M1330 170v40M1340 170v40M1350 170v40M1314 204l44 -30"/>
+    <path d="M1374 170v40M1384 170v40M1394 170v40M1404 170v40M1368 204l44 -30"/>
+    <path d="M1428 170v40M1438 170v40M1448 170v40M1458 170v40M1422 204l44 -30"/>
+    <path d="M1482 170v40M1492 170v40M1502 170v40M1512 170v40M1476 204l44 -30"/>
+    <path d="M1536 170v40M1546 170v40M1556 170v40M1566 170v40M1530 204l44 -30"/>
+    <path d="M1590 170v40M1600 170v40M1610 170v40"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1324" y="250" width="78" height="44" stroke="#14231d" stroke-width="3"/>
+    <path d="M1406 272h70m-14 -10l14 10l-14 10" stroke="#14231d" stroke-width="3"/>
+    <rect x="1484" y="248" width="86" height="48" stroke="#14231d" stroke-width="3"/>
+    <path d="M1492 254l70 36M1562 254l-70 36" stroke="#7d2c24" stroke-width="4"/>
+    <path d="M1590 300q20 -40 44 -6" stroke="#7d2c24" stroke-width="3"/>
+    <circle cx="1612" cy="316" r="3" fill="#7d2c24" stroke="none"/>
+  </g>
+  <text x="1363" y="279" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="18" text-anchor="middle" fill="#14231d">dev</text>
+  <text x="1527" y="280" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="18" text-anchor="middle" fill="#14231d">prod</text>
+  <text x="1330" y="336" font-family="'Segoe Print','Comic Sans MS',cursive" font-size="16" fill="#14231d" opacity=".8">sexta?</text>
+  <rect x="1360" y="362" width="240" height="8" fill="#2f3633"/>
+  <rect x="1400" y="355" width="38" height="7" rx="2" fill="#20473a"/><rect x="1446" y="355" width="38" height="7" rx="2" fill="#6b2a23"/>
+  <rect x="1628" y="152" width="40" height="40" fill="#8a8547" transform="rotate(7 1648 172)"/>
+  <rect x="1610" y="200" width="40" height="40" fill="#5f7d5a" transform="rotate(-5 1630 220)"/>
+
+  <!-- cadeira vazia -->
+  <g>
+    <path d="M806 470 Q960 438 1114 470 L1100 706 L820 706 Z" fill="#0c1411"/>
+    <path d="M806 470 Q960 438 1114 470 L1112 486 Q960 456 808 486 Z" fill="#1f322a"/>
+    <path d="M880 500 L874 706 M1040 500 L1046 706" stroke="#060a09" stroke-width="4"/>
+    <path d="M820 706 L1100 706 L1110 740 L810 740 Z" fill="#07100d"/>
+  </g>
+
+  <!-- arquivo e CRT -->
+  <rect width="1920" height="1080" fill="url(#crt)"/>
+  <g>
+    <polygon points="1690,566 1720,580 1720,960 1690,960" fill="#090f0d"/>
+    <rect x="1412" y="560" width="280" height="400" fill="#141c19"/>
+    <rect x="1412" y="552" width="280" height="12" fill="#26322d"/>
+    <rect x="1412" y="552" width="280" height="2" fill="#4b5e55"/>
+    <rect x="1426" y="580" width="252" height="118" fill="#18221e"/><rect x="1426" y="712" width="252" height="118" fill="#18221e"/>
+    <rect x="1426" y="580" width="252" height="3" fill="#2f3e37"/><rect x="1426" y="712" width="252" height="3" fill="#2f3e37"/>
+    <rect x="1520" y="614" width="64" height="12" fill="#0a0f0d"/><rect x="1520" y="614" width="64" height="3" fill="#56675f"/>
+    <rect x="1520" y="746" width="64" height="12" fill="#0a0f0d"/><rect x="1520" y="746" width="64" height="3" fill="#56675f"/>
+    <rect x="1536" y="596" width="32" height="12" fill="#a9ad97" opacity=".35"/>
+  </g>
+  <g>
+    <polygon points="1450,380 1652,380 1676,396 1676,540 1474,540 1450,524" fill="#16170f"/>
+    <rect x="1434" y="372" width="222" height="172" fill="#3a392e"/>
+    <rect x="1434" y="372" width="222" height="3" fill="#6c6a56"/>
+    <rect x="1434" y="372" width="4" height="172" fill="#55533f"/>
+    <rect x="1456" y="390" width="178" height="128" rx="16" fill="url(#screen)"/>
+    <g fill="#91c9b0">
+      <rect x="1474" y="408" width="72" height="6" opacity=".9"/><rect x="1474" y="422" width="118" height="6" opacity=".55"/>
+      <rect x="1474" y="436" width="96" height="6" opacity=".55"/><rect x="1474" y="450" width="40" height="6" opacity=".9"/>
+      <rect x="1474" y="478" width="14" height="6" opacity=".9"/><rect x="1494" y="478" width="10" height="10"/>
+    </g>
+    <rect x="1456" y="390" width="178" height="128" rx="16" fill="url(#scan)"/>
+    <path d="M1462 396 Q1546 386 1628 396" stroke="#cfe9dc" stroke-width="3" opacity=".25" fill="none"/>
+    <rect x="1606" y="526" width="18" height="6" fill="#7fcf9d" opacity=".8"/>
+    <polygon points="1500,544 1590,544 1604,556 1486,556" fill="#2a2a21"/>
+  </g>
+  <path d="M1666 500 C1720 520 1712 600 1704 700 S1720 900 1760 1080" stroke="#030504" stroke-width="7" fill="none"/>
+  <path d="M1652 520 C1690 560 1676 620 1730 640 S1900 620 1920 700" stroke="#030504" stroke-width="5" fill="none"/>
+  <path d="M0 640 C120 652 140 700 196 714" stroke="#030504" stroke-width="5" fill="none"/>
+  <rect width="1920" height="1080" fill="url(#edges)"/>
+</svg>
