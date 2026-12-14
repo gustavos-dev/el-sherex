@@ -41,7 +41,7 @@ Ambos confirmam prontidão. O servidor sorteia os personagens e o primeiro turno
 
 Digite `!shoot enemy` ou `!shoot self` no prompt e confirme com Enter. Clicar na arma, **TRINTA E DOZE**, preenche `!shoot `. BAN tira um token. PRINT não tira nada. Disparar PRINT contra si mantém o turno. Os outros três resultados passam a vez. Não há limite de tempo.
 
-Skills usam `/` seguido do nome, como `/sherex` (também `/el sherex`) ou `/prints do rato`, e não passam a vez. Clicar numa skill própria preenche o prompt sem executar. `@audio on`, `@audio off` e `@fullscreen` ajustam o jogo. Comandos aceitam maiúsculas ou minúsculas; só a lista acima é reconhecida.
+Skills usam `/` seguido do nome, como `/sherex` (também `/el sherex`) ou `/café` (também `/cafe`), e não passam a vez. Clicar numa skill própria preenche o prompt sem executar. `@audio on`, `@audio off` e `@fullscreen` ajustam o jogo. Comandos aceitam maiúsculas ou minúsculas; só a lista acima é reconhecida.
 
 | Skill | Efeito |
 | --- | --- |
@@ -50,7 +50,7 @@ Skills usam `/` seguido do nome, como `/sherex` (também `/el sherex`) ou `/prin
 | TUNTUN SAHUR | Dobra o dano do próximo disparo, inclusive contra si. Um BLANK também consome o efeito. |
 | EL PRINT | Descarta o próximo cartucho e revela seu tipo aos dois. |
 | EL ERRO | Inverte o próximo cartucho em segredo. |
-| PRINTS DO RATO | Recupera um token até o máximo de quatro. |
+| CAFÉ | Recupera um token até o máximo de quatro. Id no servidor: `prints_do_rato`. |
 
 Curas com tokens cheios e efeitos já ativos são rejeitados e a skill permanece no inventário. Ao esvaziar a carga, cada jogador recebe até três skills aleatórias de igual probabilidade, com repetições, até ter oito. Turno, efeitos pendentes e skills antigas são preservados.
 

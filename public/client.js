@@ -19,9 +19,9 @@ const skills = {
   tuntun_sahur: ['TUNTUN SAHUR', 'Próximo disparo com dano dobrado, inclusive em você.'],
   el_print: ['EL PRINT', 'Descarta a próxima carga e mostra o tipo aos dois.'],
   el_erro: ['EL ERRO', 'Inverte a próxima carga. Ninguém vê.'],
-  prints_do_rato: ['PRINTS DO RATO', 'Recupera 1 token, até 4.']
+  prints_do_rato: ['CAFÉ', 'Recupera 1 token, até 4.']
 }
-const aliases = { 'el sherex': 'sherex' }
+const aliases = { 'el sherex': 'sherex', cafe: 'prints_do_rato' }
 const portraits = { CRAUDE: '/assets/characters/craude.webp', 'EL GATO': '/assets/characters/el-gato.webp' }
 const shellName = { LIVE: 'BAN', BLANK: 'PRINT' }
 
@@ -265,9 +265,10 @@ function options() {
     ['@fullscreen', 'Tela cheia.']
   ]
 }
+const plain = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
 function suggest() {
   const text = $('cmd').value.toLowerCase().trimStart()
-  const list = text && '/!@'.includes(text[0]) ? options().filter(([c]) => c.startsWith(text) && c !== text.trim()).slice(0, 6) : []
+  const list = text && '/!@'.includes(text[0]) ? options().filter(([c]) => plain(c).startsWith(plain(text)) && c !== text.trim()).slice(0, 6) : []
   picked = Math.min(picked, list.length - 1)
   $('suggest').replaceChildren(...list.map(([cmd, hint], i) => {
     const li = document.createElement('li')
@@ -295,7 +296,7 @@ function fill(text) {
 
 // ── Render ─────────────────────────────────────────────
 const say = text => text.replace(/\b(LIVE|BLANK)\b/g, m => shellName[m])
-  .replace(/^(.+) usou (.+?)\.(?: Descarte: (\w+)\.)?$/, (_, who, skill, shell) => who + ' → /' + skill.toLowerCase() + (shell ? ' · descarte ' + shell : ''))
+  .replace(/^(.+) usou (.+?)\.(?: Descarte: (\w+)\.)?$/, (_, who, skill, shell) => who + ' → /' + (skills[skill.toLowerCase().replaceAll(' ', '_')]?.[0] ?? skill).toLowerCase() + (shell ? ' · descarte ' + shell : ''))
   .replace(/ recebeu (\d) de dano\./, ' −$1 token')
   .replace('Nova carga na mesa. Itens distribuídos.', 'Nova carga. Skills distribuídas.')
 function tokens(el, lives) {

@@ -113,7 +113,7 @@ try {
     await turn.locator('#cmd').press('Enter')
     await turn.waitForFunction(n => document.querySelectorAll('#mySkills [data-id]').length === n - 1, before)
     await wait.waitForFunction(n => document.querySelectorAll('#foeSkills [data-id]').length === n - 1, before)
-  } else console.log('Inventário só com PRINTS DO RATO; uso de skill não exercitado.')
+  } else console.log('Inventário só com CAFÉ; uso de skill não exercitado.')
 
   // Disparo por comando e tokens sincronizados.
   await turn.waitForFunction(() => !document.body.dataset.load, null, { timeout: 12000 })
