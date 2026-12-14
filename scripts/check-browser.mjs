@@ -99,7 +99,7 @@ try {
   // Tooltip, click-to-fill sem executar e Enter para confirmar.
   const owned = turn.locator('#mySkills [data-id]')
   const before = await owned.count()
-  const types = await owned.evaluateAll(els => els.map(e => e.querySelector('img').src.match(/skills\/(\w+)\.svg/)[1]))
+  const types = await owned.evaluateAll(els => els.map(e => e.querySelector('img').src.match(/skills\/(\w+)\.webp/)[1]))
   const index = types.findIndex(t => t !== 'prints_do_rato')
   if (index >= 0) {
     const slot = owned.nth(index)
