@@ -34,7 +34,7 @@ body:is([data-screen=play],[data-screen=result]) .foe{opacity:1;translate:0 0}
 @keyframes grain{33%{background-position:-97px 41px}66%{background-position:53px -88px}}
 
 /* arma e mesa */
-.gun{position:absolute;left:31.5%;top:63.5%;width:35%;aspect-ratio:840/300;rotate:-4deg;transition:translate .45s cubic-bezier(.2,.8,.2,1),opacity .3s,filter .3s;filter:brightness(.82)}
+.gun{position:absolute;left:32%;top:64%;width:35%;aspect-ratio:770/260;rotate:-4deg;transition:translate .45s cubic-bezier(.2,.8,.2,1),opacity .3s,filter .3s;filter:brightness(.82)}
 .gun img{width:100%;height:100%;display:block}
 .gun[aria-disabled=false]{filter:brightness(1)}
 .gun[aria-disabled=false]:hover{filter:brightness(1.15) drop-shadow(0 0 calc(var(--u)*1.2) rgb(242 194 123/.35))}
