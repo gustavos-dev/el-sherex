@@ -1,6 +1,6 @@
 # Direção do frontend
 
-A identidade é **EL SHEREX**. Use Buckshot Roulette como referência de enquadramento e tensão, No, I`m Not a Human como referência de atmosfera e Claude Code como referência para a interface de comandos. Os assets definitivos serão fornecidos depois.
+A identidade é **EL SHEREX**. Use Buckshot Roulette como referência de enquadramento e tensão, No, I'm Not a Human como referência de atmosfera e Claude Code como referência para a interface de comandos. Os assets definitivos serão fornecidos depois.
 
 ## Cena e interface
 

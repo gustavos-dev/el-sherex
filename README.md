@@ -14,7 +14,6 @@ O servidor usa Node.js, Express e Socket.IO. O cliente usa HTML, CSS e JavaScrip
 
 Para contribuir, consulte [AGENTS.md](AGENTS.md).
 
-
 ## Executar
 
 Use Node.js LTS (validado com 24.21.0) e npm. No diretório do projeto:
