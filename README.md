@@ -70,7 +70,7 @@ Para repetir a validação da interface, com Chrome instalado, execute `npm exec
 
 ## Assets e áudio
 
-A interface está em `public/index.html`, `style.css` e `client.js`; as decisões visuais e os pontos de substituição de arte estão em [DESIGN.md](DESIGN.md). Os personagens ficam em `public/assets/characters/`: `craude.png` é o robô de moletom (CRAUDE) e `el-gato.png` é o rapaz de camiseta CRAUDE (EL GATO). O jogo carrega as cópias `.webp`. As skills usam `public/assets/skills/<id>.svg`, com os identificadores de `src/game.js`. Cenário, mesa, luminária e arma são SVGs próprios e provisórios.
+A interface está em `public/index.html`, `style.css` e `client.js`; as decisões visuais e os pontos de substituição de arte estão em [DESIGN.md](DESIGN.md). Os personagens ficam em `public/assets/characters/`: `craude.png` é o robô de moletom (CRAUDE) e `el-gato.png` é o rapaz de camiseta CRAUDE (EL GATO). O jogo carrega as cópias `.webp`. As skills usam `public/assets/skills/<id>.webp` (256 px), geradas dos PNGs originais ao lado, com os identificadores de `src/game.js`: CAFÉ é `prints_do_rato`. Cenário, mesa, luminária e arma são SVGs próprios e provisórios.
 
 O cliente dispara eventos DOM `sherex:cue`. O campo `detail` identifica acontecimentos como `join`, `round_start`, `item`, `shot_live`, `shot_blank`, `damage`, `reload`, `victory`, `defeat` e `disconnect`. O cliente já escuta esses eventos e toca sons sintetizados provisórios (mapa `sounds` em `client.js`), desligáveis com `@audio off`. A resolução do turno é independente da reprodução.
 

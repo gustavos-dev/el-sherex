@@ -136,7 +136,7 @@ body.my-turn #turn{color:var(--light)}
 .grid{display:grid;grid-template-columns:repeat(2,calc(var(--u)*6));gap:calc(var(--u)*.9)}
 .slot{position:relative;width:calc(var(--u)*6);aspect-ratio:1;display:grid;place-items:center;border:1px solid rgb(214 217 200/.14);background:rgb(8 14 12/.55)}
 .slot.empty{border-color:rgb(214 217 200/.08);background:rgb(5 9 8/.4)}
-.slot img{width:62%;height:62%;opacity:.92}
+.slot img{width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 2px 3px rgb(0 0 0/.6))}
 #foeSkills .slot:not(.empty){background:rgb(20 43 35/.55)}
 #mySkills .slot:not(.empty){background:rgb(40 107 86/.32);border-color:rgb(145 201 176/.38)}
 #mySkills .slot:not(.empty):hover{background:rgb(40 107 86/.6);border-color:var(--light)}

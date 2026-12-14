@@ -332,7 +332,7 @@ function slots(grid, inventory, mine) {
     slot.setAttribute('aria-label', name + '. ' + effect)
     if (mine) slot.onclick = () => fill('/' + name.toLowerCase())
     const img = document.createElement('img'), tip = document.createElement('span')
-    img.src = '/assets/skills/' + item.type + '.svg'
+    img.src = '/assets/skills/' + item.type + '.webp'
     img.alt = ''
     tip.className = 'tip'
     tip.setAttribute('aria-hidden', 'true')
