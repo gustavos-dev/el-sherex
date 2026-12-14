@@ -18,12 +18,6 @@
       <stop offset=".8" stop-color="#000" stop-opacity="0"/>
       <stop offset="1" stop-color="#000" stop-opacity=".5"/>
     </linearGradient>
-    <linearGradient id="mug" x1="0" x2="1">
-      <stop offset="0" stop-color="#4c4f45"/>
-      <stop offset=".55" stop-color="#9fa290"/>
-      <stop offset=".8" stop-color="#c3c6b2"/>
-      <stop offset="1" stop-color="#7d8072"/>
-    </linearGradient>
     <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
     <clipPath id="top"><polygon points="462,690 1458,690 1990,1012 -70,1012"/></clipPath>
   </defs>
@@ -80,34 +74,4 @@
   <polygon points="500,1012 1420,1012 1420,1016 500,1016" fill="#a77748" opacity=".7"/>
   <rect y="1018" width="1920" height="62" fill="url(#sides)"/>
 
-  <!-- caneca -->
-  <g>
-    <ellipse cx="404" cy="918" rx="66" ry="15" fill="#000" opacity=".55" filter="url(#soft)"/>
-    <path d="M362 852 q-36 4 -34 30 q2 26 38 24" stroke="#55584c" stroke-width="11" fill="none"/>
-    <path d="M362 852 q-36 4 -34 30 q2 26 38 24" stroke="#80836f" stroke-width="3" fill="none" transform="translate(-3 -2)"/>
-    <path d="M364 826 L364 904 Q404 922 446 904 L446 826 Z" fill="url(#mug)"/>
-    <ellipse cx="405" cy="826" rx="41" ry="12" fill="#cfd2bf"/>
-    <ellipse cx="405" cy="827" rx="35" ry="9" fill="#1c130c"/>
-    <ellipse cx="410" cy="829" rx="18" ry="4" fill="#3a2717" opacity=".8"/>
-    <text x="405" y="874" font-family="'Courier New',monospace" font-weight="700" font-size="15" text-anchor="middle" fill="#2a2c25">#1 DEV</text>
-  </g>
-
-  <!-- papéis -->
-  <g>
-    <polygon points="1366,876 1548,860 1600,946 1400,968" fill="#000" opacity=".45" filter="url(#soft)"/>
-    <polygon points="1360,862 1530,848 1578,930 1392,950" fill="#6d6f61"/>
-    <polygon points="1352,852 1522,842 1566,922 1382,938" fill="#8f9180"/>
-    <polygon points="1346,842 1514,834 1556,912 1374,926" fill="#a8aa97"/>
-    <g stroke="#55574b" stroke-width="2.5" opacity=".75">
-      <line x1="1370" y1="856" x2="1490" y2="850"/><line x1="1374" y1="866" x2="1508" y2="859"/>
-      <line x1="1378" y1="876" x2="1470" y2="871"/><line x1="1382" y1="886" x2="1514" y2="879"/>
-      <line x1="1386" y1="896" x2="1500" y2="890"/>
-    </g>
-    <polygon points="1478,890 1530,886 1540,906 1488,911" fill="none" stroke="#8e3326" stroke-width="3" opacity=".8"/>
-    <rect x="1440" y="900" width="120" height="5" fill="#1b1d18" transform="rotate(-20 1500 902)"/>
-  </g>
-
-  <!-- post-it -->
-  <polygon points="556,744 610,740 616,780 560,786" fill="#7a7640" transform="rotate(-6 586 762)"/>
-  <path d="M566 756q14 -4 26 0M568 766q10 -3 20 0" stroke="#3a3820" stroke-width="2" fill="none" transform="rotate(-6 586 762)"/>
 </svg>

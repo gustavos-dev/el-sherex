@@ -9,7 +9,7 @@ Primeira pessoa, sentado à mesa. Seis camadas, todas em `public/index.html` den
 1. `assets/environment/room.svg`: parede em painéis, estante com fichários e um pato de borracha, quadro branco com marcas de dias contados, arquivo com monitor CRT ligado, cadeira vazia.
 2. Adversário: PNG original em `assets/characters/`, atrás da mesa, sombra projetada na parede.
 3. `assets/environment/lamp.svg`: luminária pendente sobre a mesa. Única luz quente da sala.
-4. `assets/environment/desk.svg`: mesa de madeira gasta em perspectiva (ponto de fuga na altura dos olhos do adversário), caneca, papéis.
+4. `assets/environment/desk.svg`: mesa de madeira gasta em perspectiva (ponto de fuga na altura dos olhos do adversário).
 5. Arma (`assets/weapons/trinta-e-doze.svg`) e o cartucho (CSS).
 6. Luz, vinheta e grão (`assets/ui/grain.png`), depois o HUD.
 
