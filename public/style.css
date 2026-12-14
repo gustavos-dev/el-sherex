@@ -34,18 +34,18 @@ body:is([data-screen=play],[data-screen=result]) .foe{opacity:1;translate:0 0}
 @keyframes grain{33%{background-position:-97px 41px}66%{background-position:53px -88px}}
 
 /* arma e mesa */
-.gun{position:absolute;left:32%;top:64%;width:35%;aspect-ratio:770/260;rotate:-4deg;transition:translate .45s cubic-bezier(.2,.8,.2,1),opacity .3s,filter .3s;filter:brightness(.82)}
+.gun{position:absolute;left:29.635%;top:62.593%;width:41.927%;aspect-ratio:805/413;transition:translate .45s cubic-bezier(.2,.8,.2,1),opacity .3s,filter .3s;filter:brightness(.82)}
 .gun img{width:100%;height:100%;display:block}
 .gun[aria-disabled=false]{filter:brightness(1)}
 .gun[aria-disabled=false]:hover{filter:brightness(1.15) drop-shadow(0 0 calc(var(--u)*1.2) rgb(242 194 123/.35))}
 /* Nome só no hover/foco: a arma se apresenta pela forma. */
-.gun::after{content:attr(aria-label);position:absolute;left:50%;top:-8%;translate:-50% -100%;rotate:4deg;padding:.4em .7em;background:#050908;border:1px solid rgb(214 217 200/.2);color:var(--text);font-size:calc(var(--hud)*.85);letter-spacing:.08em;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}
+.gun::after{content:attr(aria-label);position:absolute;left:50%;top:10%;translate:-50% -100%;padding:.4em .7em;background:#050908;border:1px solid rgb(214 217 200/.2);color:var(--text);font-size:calc(var(--hud)*.85);letter-spacing:.08em;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}
 .gun[aria-disabled=false]:is(:hover,:focus-visible)::after{opacity:1}
 .gun.powered img{filter:drop-shadow(0 0 calc(var(--u)*1.2) rgb(208 74 50/.8))}
 body[data-load] .gun{translate:0 60%;opacity:0;pointer-events:none}
 body[data-load=exit] .gun{translate:0 0;opacity:1}
 .gun.kick{animation:kick .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes kick{30%{translate:-2% -6%;rotate:-7deg}}
+@keyframes kick{30%{translate:-1.5% -4%;rotate:-3deg}}
 .table-note{position:absolute;left:67.5%;top:61.2%;margin:0;display:grid;justify-items:start;gap:calc(var(--u)*.6);font-size:calc(var(--hud)*.85);letter-spacing:.08em}
 body[data-load] .table-note{opacity:0}
 #private:not(:empty){color:var(--text);padding:.15em .5em;background:rgb(5 9 8/.85);border-left:2px solid var(--text)}

@@ -52,7 +52,7 @@ Peso, não enfeite. Só em mudança de estado: cartucho (5 s, fecha, embaralha, 
 | --- | --- |
 | Skills | `public/assets/skills/<id>.svg` (id de `src/game.js`) |
 | Cenário, mesa, luminária | `public/assets/environment/` |
-| Arma | `public/assets/weapons/trinta-e-doze.svg` |
+| Arma | `public/assets/weapons/trinta-e-doze.svg`, gerado por `scripts/draw-gun.mjs` (malha low-poly projetada com a câmera da mesa; o script imprime a posição de `.gun`) |
 | Personagens | `public/assets/characters/{craude,el-gato}.webp` (originais `.png` ao lado) |
 | Cartucho e tokens | classes `.shell` e `.token` em `public/style.css` |
 | Áudio | mapa `sounds` em `public/client.js` (sintetizado; trocar por arquivos em `public/assets/audio/`) |
