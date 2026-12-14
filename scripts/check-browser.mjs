@@ -55,7 +55,7 @@ try {
   assert.deepEqual([...names].sort(), ['CRAUDE', 'EL GATO'])
   for (const [i, p] of pages.entries()) {
     assert.equal(await p.locator('#foeName').textContent(), names[1 - i])
-    assert.match(await p.locator('#foeArt').getAttribute('src'), names[1 - i] === 'CRAUDE' ? /craude/ : /el-gato/)
+    assert.match(await p.locator('#foe').getAttribute('style'), names[1 - i] === 'CRAUDE' ? /craude/ : /el-gato/)
   }
 
   // Cartucho: composição agrupada, arma travada, recarga no meio não reinicia os 5 s.

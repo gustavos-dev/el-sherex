@@ -1,6 +1,6 @@
 # EL SHEREX
 
-Jogo acadêmico de estratégia e sorte em rede. EL GATO e CRAUDE disputam uma MD3 no escritório do Super Hero. Os personagens satirizam memes e têm as mesmas capacidades. O jogo usa uma fila abstrata de cartuchos e funciona sem imagens ou áudio.
+Jogo acadêmico de estratégia e sorte em rede. EL GATO e CRAUDE disputam uma MD3 no escritório do Super Hero. Os personagens satirizam memes e têm as mesmas capacidades. A partida acontece em primeira pessoa, sentado à mesa diante do adversário, e é jogada por um prompt de comandos.
 
 ## Stack e estrutura
 
@@ -23,11 +23,11 @@ npm install
 npm start
 ```
 
-Abra [o jogo local](http://localhost:3000). Para desenvolver, use `npm run dev` (reinício ao editar o servidor). Para rodar os testes, use `npm test`. No PowerShell que restringe scripts, use `npm.cmd`. Para outra porta, defina `$env:PORT = "3001"` antes de iniciar.
+Abra [o jogo local](http://localhost:3000). Para desenvolver, use `npm run dev` (reinício ao editar o servidor) ou `npm run dev:live`, que também recarrega a página ao editar `public/` e troca o CSS sem perder a sala. Para rodar os testes, use `npm test`. No PowerShell que restringe scripts, use `npm.cmd`. Para outra porta, defina `$env:PORT = "3001"` antes de iniciar.
 
 ## Testar com dois participantes
 
-1. No mesmo computador, abra o jogo em duas janelas independentes (por exemplo, uma normal e outra anônima). Clique em **Jogar** e **Pronto** em ambas.
+1. No mesmo computador, abra o jogo em duas janelas independentes (por exemplo, uma normal e outra anônima). Clique em **jogar** e **pronto** em ambas.
 2. Para o teste físico, conecte os dois computadores à mesma rede privada. No servidor Windows, execute `ipconfig` e procure o **Endereço IPv4** do adaptador Wi-Fi ou Ethernet em uso.
 3. No segundo computador, abra `http://IP-DO-SERVIDOR:3000` substituindo o endereço. Por exemplo, para 192.168.1.20, use `http://192.168.1.20:3000`. Basta um navegador.
 4. O processo escuta em `0.0.0.0`. Se o segundo computador não conectar, verifique o perfil da rede e, em **Segurança do Windows → Firewall e proteção de rede → Permitir um aplicativo pelo firewall**, confira a permissão do Node.js para a rede **Privada**. Mantenha o firewall ativo.
@@ -37,24 +37,24 @@ A validação física em dois computadores fica para o responsável pelo projeto
 
 ## Como jogar
 
-Ambos confirmam prontidão. O servidor sorteia os personagens e o primeiro turno. Cada duelo começa com quatro vidas, três itens por pessoa e uma carga embaralhada de dois a oito cartuchos com pelo menos um LIVE e um BLANK. A mesa mostra a composição **inicial** e quantos cartuchos restam.
+Ambos confirmam prontidão. O servidor sorteia os personagens e o primeiro turno. Cada duelo começa com quatro **tokens** (vidas), três **skills** (itens) por pessoa e uma carga embaralhada de dois a oito cartuchos com pelo menos um **BAN** (bala real, `LIVE` no servidor) e um **PRINT** (bala falsa, `BLANK` no servidor). Antes de cada carga, o cartucho mostra a composição agrupada por tipo durante cinco segundos, fecha, embaralha e sai da mesa; só então a arma volta. Depois disso, a mesa mostra apenas quantos cartuchos restam.
 
-Clique em **TRINTA E DOZE** e escolha o alvo. LIVE causa um ponto de dano. BLANK causa zero. Disparar BLANK contra si mantém o turno. Os outros três resultados passam a vez. Não há limite de tempo.
+Digite `!shoot enemy` ou `!shoot self` no prompt e confirme com Enter. Clicar na arma, **TRINTA E DOZE**, preenche `!shoot `. BAN tira um token. PRINT não tira nada. Disparar PRINT contra si mantém o turno. Os outros três resultados passam a vez. Não há limite de tempo.
 
-Clique em um item próprio para usá-lo sem passar a vez. Cada unidade tem seu próprio identificador.
+Skills usam `/` seguido do nome, como `/sherex` (também `/el sherex`) ou `/prints do rato`, e não passam a vez. Clicar numa skill própria preenche o prompt sem executar. `@audio on`, `@audio off` e `@fullscreen` ajustam o jogo. Comandos aceitam maiúsculas ou minúsculas; só a lista acima é reconhecida.
 
-| Item | Efeito |
+| Skill | Efeito |
 | --- | --- |
 | SHEREX | Mostra o próximo cartucho somente a quem usou. A revelação desaparece após inversão, descarte ou disparo. |
 | GROQUE | Cancela a próxima transferência de turno para o adversário. |
 | TUNTUN SAHUR | Dobra o dano do próximo disparo, inclusive contra si. Um BLANK também consome o efeito. |
 | EL PRINT | Descarta o próximo cartucho e revela seu tipo aos dois. |
 | EL ERRO | Inverte o próximo cartucho em segredo. |
-| PRINTS DO RATO | Recupera uma vida até o máximo de quatro. |
+| PRINTS DO RATO | Recupera um token até o máximo de quatro. |
 
-Curas com vida cheia e efeitos já ativos são rejeitados e o item permanece no inventário. Ao esvaziar a carga, cada jogador recebe até três itens aleatórios de igual probabilidade, com repetições, até ter oito. Turno, efeitos pendentes e itens antigos são preservados.
+Curas com tokens cheios e efeitos já ativos são rejeitados e a skill permanece no inventário. Ao esvaziar a carga, cada jogador recebe até três skills aleatórias de igual probabilidade, com repetições, até ter oito. Turno, efeitos pendentes e skills antigas são preservados.
 
-Ao zerar as vidas de alguém, o adversário pontua. Quem perdeu abre o duelo seguinte. Vidas, itens, carga e efeitos são renovados. O primeiro a vencer dois duelos ganha a MD3. Os dois precisam confirmar **Revanche** para zerar o placar e sortear novamente personagens e primeiro turno.
+Ao zerar os tokens de alguém, o adversário pontua. Quem perdeu abre o duelo seguinte. Tokens, skills, carga e efeitos são renovados. O primeiro a vencer dois duelos ganha a MD3. Os dois precisam confirmar **revanche** para zerar o placar e sortear novamente personagens e primeiro turno.
 
 ## Os cinco requisitos da atividade
 
@@ -66,17 +66,17 @@ Ao zerar as vidas de alguém, o adversário pontua. Quem perdeu abre o duelo seg
 
 `tests/network.test.js` usa clientes Socket.IO reais e portas locais efêmeras. Testa conexão, concorrência, revanche, reserva e expiração. O relógio da reserva é encurtado somente na instância de teste.
 
-Para repetir a validação da interface, com Chrome instalado, execute `npm exec --yes --package=playwright -- node scripts/check-browser.mjs`. O comando usa o Playwright do cache do npm e inicia uma sala isolada numa porta efêmera. Ele abre dois contextos independentes, testa prontidão simultânea, reconexão, MD3 e revanche e verifica o console. O jogo em si funciona sem Playwright.
+Para repetir a validação da interface, com Chrome instalado, execute `npm exec --yes --package=playwright -- node scripts/check-browser.mjs`. O comando usa o Playwright do cache do npm e inicia uma sala isolada numa porta efêmera. Ele abre dois contextos independentes e testa prontidão simultânea, personagens, os cinco segundos do cartucho (inclusive com recarga da aba no meio), slots, tooltip, click-to-fill, comandos, tokens sincronizados, quatro resoluções, reconexão, MD3 jogada por comandos e revanche. Também verifica o console e que a composição da carga não fica no DOM. Uma MD3 leva cerca de um minuto por causa das apresentações do cartucho. O jogo em si funciona sem Playwright.
 
 ## Assets e áudio
 
-A interface provisória está em `public/index.html`, `style.css` e `client.js`. Para integrar arte, coloque arquivos em `public/assets/{characters,environment,weapons,items,audio,ui}/` conforme necessário. Use os identificadores de itens de `src/game.js` e os nomes estáveis dos personagens no mapeamento visual. Substitua o conteúdo dos painéis e do botão da arma preservando os controles de teclado.
+A interface está em `public/index.html`, `style.css` e `client.js`; as decisões visuais e os pontos de substituição de arte estão em [DESIGN.md](DESIGN.md). Os personagens ficam em `public/assets/characters/`: `craude.png` é o robô de moletom (CRAUDE) e `el-gato.png` é o rapaz de camiseta CRAUDE (EL GATO). O jogo carrega as cópias `.webp`. As skills usam `public/assets/skills/<id>.svg`, com os identificadores de `src/game.js`. Cenário, mesa, luminária e arma são SVGs próprios e provisórios.
 
-O cliente dispara eventos DOM `sherex:cue`. O campo `detail` identifica acontecimentos como `join`, `round_start`, `item`, `shot_live`, `shot_blank`, `damage`, `reload`, `victory`, `defeat` e `disconnect`. Um futuro listener pode tocar áudio local. A resolução do turno é independente da reprodução.
+O cliente dispara eventos DOM `sherex:cue`. O campo `detail` identifica acontecimentos como `join`, `round_start`, `item`, `shot_live`, `shot_blank`, `damage`, `reload`, `victory`, `defeat` e `disconnect`. O cliente já escuta esses eventos e toca sons sintetizados provisórios (mapa `sounds` em `client.js`), desligáveis com `@audio off`. A resolução do turno é independente da reprodução.
 
 ## Referências e licenças
 
-Implementação própria das regras, servidor e interface. Nenhum trecho de jogo ou asset foi incorporado das referências. Express, Socket.IO e socket.io-client são distribuídos sob MIT e mantêm as licenças nas dependências instaladas.
+Implementação própria das regras, servidor e interface. Nenhum trecho de jogo ou asset foi incorporado das referências. As fontes Departure Mono e JetBrains Mono são distribuídas sob SIL OFL 1.1, com as licenças em `public/assets/fonts/`. Express, Socket.IO e socket.io-client são distribuídos sob MIT e mantêm as licenças nas dependências instaladas.
 
 - Lógica e apresentação web: [Buckshot Reborn](https://github.com/maciejay0/Buckshot-Roulette-Godot).
 - Fluxo multiplayer, ações e inventário: [BugShot Roulette — walkthrough](https://github.com/AadishY/BugShot-Roulette/blob/main/mp_logic_walkthrough.md) e [arquitetura](https://github.com/AadishY/BugShot-Roulette/blob/main/PROJECT_ARCHITECTURE.md).
@@ -85,5 +85,5 @@ Implementação própria das regras, servidor e interface. Nenhum trecho de jogo
 
 ## Limites desta versão
 
-Uma sala e uma MD3 por vez. Reiniciar o servidor perde as sessões. Interface prioriza desktop. A arte do cenário e dos personagens, os áudios, as animações finais e o refinamento visual serão integrados na etapa artística.
+Uma sala e uma MD3 por vez. Reiniciar o servidor perde as sessões. Interface prioriza desktop (1920×1080 e 1366×768). Arte definitiva de skills, mesa, arma, cartucho e cenário e os áudios ainda virão. A liberação da arma após o cartucho é controlada pelo cliente; veja [as dependências do core](docs/core-dependencies.md).
 

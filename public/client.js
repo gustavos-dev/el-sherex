@@ -374,10 +374,7 @@ function render() {
   }
   const me = game.players[you], other = game.players[1 - you]
   const art = portraits[other.character]
-  if ($('foeArt').getAttribute('src') !== art) {
-    $('foeArt').src = art
-    $('foe').style.setProperty('--art', 'url("' + art + '")')
-  }
+  $('foe').style.setProperty('--art', 'url("' + art + '")')
   document.body.classList.toggle('won', me.score === 2)
   if (screen === 'result') {
     const winner = game.players.find(p => p.score === 2)
@@ -457,6 +454,7 @@ $('cmd').onkeydown = event => {
   suggest()
 }
 document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !$('settings').hidden) { $('settings').hidden = true; $('settingsButton').setAttribute('aria-expanded', 'false'); return $('settingsButton').focus() }
   if (screen !== 'play' || event.target.closest('input,button,[tabindex]') || event.ctrlKey || event.metaKey || event.altKey || event.key.length !== 1) return
   $('cmd').focus()
 })
